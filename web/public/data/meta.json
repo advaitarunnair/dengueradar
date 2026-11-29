@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T11:37:51+08:00",
- "epi_week": "2026-W47",
+ "generated_at": "2026-11-29T10:43:20+08:00",
+ "epi_week": "2026-W48",
  "current_cases": 98,
  "case_week": "2026-W46",
  "forecast_cases": 76,
@@ -50,25 +50,30 @@
   "manual_topup_used": false
  },
  "weather": {
-  "window_end": "2026-11-27",
-  "rain_stations_with_data": 85,
+  "window_end": "2026-11-28",
+  "rain_stations_with_data": 84,
   "rain_max_missing_share": 0.1,
   "rain_window_days": 43,
   "rain_stations_skipped": [
    {
     "id": "S107",
     "name": "East Coast Park",
-    "missing_days": 18
+    "missing_days": 19
    },
    {
     "id": "S203",
     "name": "Pasir Panjang Road",
-    "missing_days": 13
+    "missing_days": 12
+   },
+   {
+    "id": "S210",
+    "name": "Woodlands Centre Road",
+    "missing_days": 5
    },
    {
     "id": "S224",
     "name": "Airport Boulevard",
-    "missing_days": 16
+    "missing_days": 17
    },
    {
     "id": "S307",
@@ -111,7 +116,7 @@
   "eligible_subzones": 241,
   "total_subzones": 332
  },
- "previous_week": "2026-W46",
+ "previous_week": "2026-W47",
  "sources": [
   {
    "name": "NEA Dengue Clusters map feed",
