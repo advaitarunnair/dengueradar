@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T10:43:20+08:00",
+ "generated_at": "2026-11-30T11:01:38+08:00",
  "epi_week": "2026-W48",
  "current_cases": 98,
  "case_week": "2026-W46",
@@ -50,7 +50,7 @@
   "manual_topup_used": false
  },
  "weather": {
-  "window_end": "2026-11-28",
+  "window_end": "2026-11-29",
   "rain_stations_with_data": 84,
   "rain_max_missing_share": 0.1,
   "rain_window_days": 43,
@@ -58,22 +58,22 @@
    {
     "id": "S107",
     "name": "East Coast Park",
-    "missing_days": 19
+    "missing_days": 20
    },
    {
     "id": "S203",
     "name": "Pasir Panjang Road",
-    "missing_days": 12
+    "missing_days": 11
    },
    {
     "id": "S210",
     "name": "Woodlands Centre Road",
-    "missing_days": 5
+    "missing_days": 6
    },
    {
     "id": "S224",
     "name": "Airport Boulevard",
-    "missing_days": 17
+    "missing_days": 18
    },
    {
     "id": "S307",
