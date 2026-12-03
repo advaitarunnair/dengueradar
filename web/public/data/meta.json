@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T01:05:42+08:00",
+ "generated_at": "2026-12-04T05:14:51+08:00",
  "epi_week": "2026-W48",
  "current_cases": 78,
  "case_week": "2026-W47",
@@ -31,13 +31,13 @@
   }
  ],
  "outlook_threshold_pct": 15.0,
- "active_clusters": 18,
- "cluster_cases": 100,
+ "active_clusters": 17,
+ "cluster_cases": 98,
  "clusters": {
   "source": "data_gov_sg",
   "source_name": "Dengue Clusters (GEOJSON)",
   "source_url": "https://data.gov.sg/datasets/d_dbfabf16158d1b0e1c420627c0819168/view",
-  "updated_at": "2026-11-27T16:14:37+08:00",
+  "updated_at": "2026-11-30T15:08:09+08:00",
   "fallback_used": true,
   "note": "NEA's cluster map feed could not be read (JSONDecodeError), so clusters come from the data.gov.sg file, which can lag NEA's page by about a week. Some listed clusters may have closed and newer ones may be missing. Check NEA's cluster page before acting."
  },
@@ -50,7 +50,7 @@
   "manual_topup_used": false
  },
  "weather": {
-  "window_end": "2026-12-02",
+  "window_end": "2026-12-03",
   "rain_stations_with_data": 84,
   "rain_max_missing_share": 0.1,
   "rain_window_days": 43,
@@ -58,22 +58,22 @@
    {
     "id": "S107",
     "name": "East Coast Park",
-    "missing_days": 23
+    "missing_days": 24
    },
    {
     "id": "S203",
     "name": "Pasir Panjang Road",
-    "missing_days": 8
+    "missing_days": 7
    },
    {
     "id": "S210",
     "name": "Woodlands Centre Road",
-    "missing_days": 9
+    "missing_days": 10
    },
    {
     "id": "S224",
     "name": "Airport Boulevard",
-    "missing_days": 21
+    "missing_days": 22
    },
    {
     "id": "S307",
@@ -86,7 +86,7 @@
     "missing_days": 6
    }
   ],
-  "rain_stations_no_data": 1,
+  "rain_stations_no_data": 4,
   "temp_stations_with_data": 16,
   "changi_source": "MSS daily records to 31 Oct 2026, then real-time station S24",
   "forecast_weather_features_missing": 0
