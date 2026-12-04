@@ -322,5 +322,32 @@
   "x": 25838.4,
   "y": 30211.5,
   "subzone_id": "bukit-merah-alexandra-hill"
+ },
+ {
+  "first_seen": "2026-12-04",
+  "epi_week": "2026-W48",
+  "locality": "Mimosa Ter / Saraca Ter",
+  "cases": 3,
+  "x": 30954.3,
+  "y": 40555.5,
+  "subzone_id": "serangoon-seletar-hills"
+ },
+ {
+  "first_seen": "2026-12-04",
+  "epi_week": "2026-W48",
+  "locality": "Lor 5 Toa Payoh (Blk 53) / Lor 6 Toa Payoh (Blk 52)",
+  "cases": 2,
+  "x": 29998.0,
+  "y": 35542.6,
+  "subzone_id": "toa-payoh-boon-teck"
+ },
+ {
+  "first_seen": "2026-12-04",
+  "epi_week": "2026-W48",
+  "locality": "Upp Thomson Rd (Meadows @ Peirce)",
+  "cases": 3,
+  "x": 27424.9,
+  "y": 40215.5,
+  "subzone_id": "ang-mo-kio-tagore"
  }
 ]

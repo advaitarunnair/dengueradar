@@ -1,7 +1,7 @@
 {
- "new_clusters": 25,
- "in_high_prior_week": 5,
- "in_high_or_elevated_prior_week": 8,
+ "new_clusters": 28,
+ "in_high_prior_week": 6,
+ "in_high_or_elevated_prior_week": 11,
  "weeks": [
   "2026-W40"
  ],
@@ -206,6 +206,30 @@
    "subzone_id": "bukit-merah-alexandra-hill",
    "snapshot_week": "2026-W46",
    "band_week_before": "Low"
+  },
+  {
+   "first_seen": "2026-12-04",
+   "locality": "Mimosa Ter / Saraca Ter",
+   "cases": 3,
+   "subzone_id": "serangoon-seletar-hills",
+   "snapshot_week": "2026-W47",
+   "band_week_before": "Elevated"
+  },
+  {
+   "first_seen": "2026-12-04",
+   "locality": "Lor 5 Toa Payoh (Blk 53) / Lor 6 Toa Payoh (Blk 52)",
+   "cases": 2,
+   "subzone_id": "toa-payoh-boon-teck",
+   "snapshot_week": "2026-W47",
+   "band_week_before": "Elevated"
+  },
+  {
+   "first_seen": "2026-12-04",
+   "locality": "Upp Thomson Rd (Meadows @ Peirce)",
+   "cases": 3,
+   "subzone_id": "ang-mo-kio-tagore",
+   "snapshot_week": "2026-W47",
+   "band_week_before": "High"
   }
  ],
  "note": "New = cluster centre more than 500 m from every earlier cluster. Band = the subzone's band in the last weekly snapshot before the cluster appeared."
