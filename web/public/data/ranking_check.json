@@ -1,7 +1,7 @@
 {
- "new_clusters": 28,
- "in_high_prior_week": 6,
- "in_high_or_elevated_prior_week": 11,
+ "new_clusters": 29,
+ "in_high_prior_week": 7,
+ "in_high_or_elevated_prior_week": 12,
  "weeks": [
   "2026-W40"
  ],
@@ -229,6 +229,14 @@
    "cases": 3,
    "subzone_id": "ang-mo-kio-tagore",
    "snapshot_week": "2026-W47",
+   "band_week_before": "High"
+  },
+  {
+   "first_seen": "2026-12-06",
+   "locality": "Clover Rise",
+   "cases": 2,
+   "subzone_id": "bishan-marymount",
+   "snapshot_week": "2026-W48",
    "band_week_before": "High"
   }
  ],

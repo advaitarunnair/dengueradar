@@ -349,5 +349,14 @@
   "x": 27424.9,
   "y": 40215.5,
   "subzone_id": "ang-mo-kio-tagore"
+ },
+ {
+  "first_seen": "2026-12-06",
+  "epi_week": "2026-W49",
+  "locality": "Clover Rise",
+  "cases": 2,
+  "x": 29113.7,
+  "y": 36829.9,
+  "subzone_id": "bishan-marymount"
  }
 ]
