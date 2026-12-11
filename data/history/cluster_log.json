@@ -358,5 +358,14 @@
   "x": 29113.7,
   "y": 36829.9,
   "subzone_id": "bishan-marymount"
+ },
+ {
+  "first_seen": "2026-12-11",
+  "epi_week": "2026-W49",
+  "locality": "Ang Mo Kio Ave 5 (Blk 521) / Ang Mo Kio Ave 8 (Blk 507, 513)",
+  "cases": 3,
+  "x": 29918.7,
+  "y": 39546.7,
+  "subzone_id": "ang-mo-kio-cheng-san"
  }
 ]
