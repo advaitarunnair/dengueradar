@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T19:14:40+08:00",
+ "generated_at": "2026-12-12T19:34:36+08:00",
  "epi_week": "2026-W49",
  "current_cases": 78,
  "case_week": "2026-W47",
@@ -31,13 +31,13 @@
   }
  ],
  "outlook_threshold_pct": 15.0,
- "active_clusters": 14,
+ "active_clusters": 13,
  "cluster_cases": 115,
  "clusters": {
   "source": "data_gov_sg",
   "source_name": "Dengue Clusters (GEOJSON)",
   "source_url": "https://data.gov.sg/datasets/d_dbfabf16158d1b0e1c420627c0819168/view",
-  "updated_at": "2026-12-08T15:12:10+08:00",
+  "updated_at": "2026-12-09T15:13:46+08:00",
   "fallback_used": true,
   "note": "NEA's cluster map feed could not be read (JSONDecodeError), so clusters come from the data.gov.sg file, which can lag NEA's page by about a week. Some listed clusters may have closed and newer ones may be missing. Check NEA's cluster page before acting."
  },
@@ -50,7 +50,7 @@
   "manual_topup_used": false
  },
  "weather": {
-  "window_end": "2026-12-10",
+  "window_end": "2026-12-11",
   "rain_stations_with_data": 85,
   "rain_max_missing_share": 0.1,
   "rain_window_days": 43,
@@ -58,12 +58,12 @@
    {
     "id": "S107",
     "name": "East Coast Park",
-    "missing_days": 31
+    "missing_days": 32
    },
    {
     "id": "S210",
     "name": "Woodlands Centre Road",
-    "missing_days": 17
+    "missing_days": 18
    },
    {
     "id": "S224",
@@ -76,12 +76,17 @@
     "missing_days": 5
    },
    {
+    "id": "S910",
+    "name": "S910",
+    "missing_days": 42
+   },
+   {
     "id": "S94",
     "name": "Pasir Ris Street 51",
     "missing_days": 6
    }
   ],
-  "rain_stations_no_data": 4,
+  "rain_stations_no_data": 3,
   "temp_stations_with_data": 16,
   "changi_source": "MSS daily records to 30 Nov 2026, then real-time station S24",
   "forecast_weather_features_missing": 0
