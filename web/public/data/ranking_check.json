@@ -1,5 +1,5 @@
 {
- "new_clusters": 30,
+ "new_clusters": 31,
  "in_high_prior_week": 8,
  "in_high_or_elevated_prior_week": 13,
  "weeks": [
@@ -246,6 +246,14 @@
    "subzone_id": "ang-mo-kio-cheng-san",
    "snapshot_week": "2026-W48",
    "band_week_before": "High"
+  },
+  {
+   "first_seen": "2026-12-13",
+   "locality": "Pasir Ris Gr (Coco Palms)",
+   "cases": 2,
+   "subzone_id": "pasir-ris-pasir-ris-central",
+   "snapshot_week": "2026-W49",
+   "band_week_before": "Low"
   }
  ],
  "note": "New = cluster centre more than 500 m from every earlier cluster. Band = the subzone's band in the last weekly snapshot before the cluster appeared."

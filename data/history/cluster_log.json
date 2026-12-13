@@ -367,5 +367,14 @@
   "x": 29918.7,
   "y": 39546.7,
   "subzone_id": "ang-mo-kio-cheng-san"
+ },
+ {
+  "first_seen": "2026-12-13",
+  "epi_week": "2026-W50",
+  "locality": "Pasir Ris Gr (Coco Palms)",
+  "cases": 2,
+  "x": 40537.1,
+  "y": 39307.2,
+  "subzone_id": "pasir-ris-pasir-ris-central"
  }
 ]
