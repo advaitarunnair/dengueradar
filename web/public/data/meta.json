@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T17:20:51+08:00",
+ "generated_at": "2026-12-14T17:45:05+08:00",
  "epi_week": "2026-W50",
  "current_cases": 78,
  "case_week": "2026-W47",
@@ -32,12 +32,12 @@
  ],
  "outlook_threshold_pct": 15.0,
  "active_clusters": 14,
- "cluster_cases": 87,
+ "cluster_cases": 94,
  "clusters": {
   "source": "data_gov_sg",
   "source_name": "Dengue Clusters (GEOJSON)",
   "source_url": "https://data.gov.sg/datasets/d_dbfabf16158d1b0e1c420627c0819168/view",
-  "updated_at": "2026-12-10T15:09:37+08:00",
+  "updated_at": "2026-12-11T15:12:28+08:00",
   "fallback_used": true,
   "note": "NEA's cluster map feed could not be read (JSONDecodeError), so clusters come from the data.gov.sg file, which can lag NEA's page by about a week. Some listed clusters may have closed and newer ones may be missing. Check NEA's cluster page before acting."
  },
@@ -50,25 +50,30 @@
   "manual_topup_used": false
  },
  "weather": {
-  "window_end": "2026-12-12",
-  "rain_stations_with_data": 85,
+  "window_end": "2026-12-13",
+  "rain_stations_with_data": 84,
   "rain_max_missing_share": 0.1,
   "rain_window_days": 43,
   "rain_stations_skipped": [
    {
     "id": "S107",
     "name": "East Coast Park",
-    "missing_days": 33
+    "missing_days": 34
    },
    {
     "id": "S210",
     "name": "Woodlands Centre Road",
-    "missing_days": 19
+    "missing_days": 20
    },
    {
     "id": "S224",
     "name": "Airport Boulevard",
     "missing_days": 25
+   },
+   {
+    "id": "S226",
+    "name": "Malan Road",
+    "missing_days": 5
    },
    {
     "id": "S307",
@@ -78,7 +83,7 @@
    {
     "id": "S910",
     "name": "S910",
-    "missing_days": 41
+    "missing_days": 40
    },
    {
     "id": "S94",
