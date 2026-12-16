@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T17:45:05+08:00",
+ "generated_at": "2026-12-16T17:39:33+08:00",
  "epi_week": "2026-W50",
  "current_cases": 78,
  "case_week": "2026-W47",
@@ -39,7 +39,7 @@
   "source_url": "https://data.gov.sg/datasets/d_dbfabf16158d1b0e1c420627c0819168/view",
   "updated_at": "2026-12-11T15:12:28+08:00",
   "fallback_used": true,
-  "note": "NEA's cluster map feed could not be read (JSONDecodeError), so clusters come from the data.gov.sg file, which can lag NEA's page by about a week. Some listed clusters may have closed and newer ones may be missing. Check NEA's cluster page before acting."
+  "note": "NEA's cluster map feed could not be read (HTTPError), so clusters come from the data.gov.sg file, which can lag NEA's page by about a week. Some listed clusters may have closed and newer ones may be missing. Check NEA's cluster page before acting."
  },
  "population_reference_year": 2025,
  "case_data": {
@@ -50,7 +50,7 @@
   "manual_topup_used": false
  },
  "weather": {
-  "window_end": "2026-12-13",
+  "window_end": "2026-12-15",
   "rain_stations_with_data": 84,
   "rain_max_missing_share": 0.1,
   "rain_window_days": 43,
@@ -58,12 +58,12 @@
    {
     "id": "S107",
     "name": "East Coast Park",
-    "missing_days": 34
+    "missing_days": 36
    },
    {
     "id": "S210",
     "name": "Woodlands Centre Road",
-    "missing_days": 20
+    "missing_days": 22
    },
    {
     "id": "S224",
@@ -73,7 +73,7 @@
    {
     "id": "S226",
     "name": "Malan Road",
-    "missing_days": 5
+    "missing_days": 7
    },
    {
     "id": "S307",
@@ -83,7 +83,7 @@
    {
     "id": "S910",
     "name": "S910",
-    "missing_days": 40
+    "missing_days": 38
    },
    {
     "id": "S94",
