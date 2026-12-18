@@ -376,5 +376,77 @@
   "x": 40537.1,
   "y": 39307.2,
   "subzone_id": "pasir-ris-pasir-ris-central"
+ },
+ {
+  "first_seen": "2026-12-18",
+  "epi_week": "2026-W50",
+  "locality": "Hougang Ave 5 (Blk 361, 363)",
+  "cases": 2,
+  "x": 34998.3,
+  "y": 39034.2,
+  "subzone_id": "hougang-kangkar"
+ },
+ {
+  "first_seen": "2026-12-18",
+  "epi_week": "2026-W50",
+  "locality": "Woodlands Circle (Blk 735, 738)",
+  "cases": 2,
+  "x": 24020.0,
+  "y": 47276.8,
+  "subzone_id": "woodlands-woodlands-east"
+ },
+ {
+  "first_seen": "2026-12-18",
+  "epi_week": "2026-W50",
+  "locality": "Bishan St 23 (Blk 205, 208, 209)",
+  "cases": 3,
+  "x": 29638.2,
+  "y": 37559.5,
+  "subzone_id": "bishan-marymount"
+ },
+ {
+  "first_seen": "2026-12-18",
+  "epi_week": "2026-W50",
+  "locality": "Geylang Bahru (Blk 57, 68)",
+  "cases": 2,
+  "x": 32053.6,
+  "y": 33813.7,
+  "subzone_id": "kallang-geylang-bahru"
+ },
+ {
+  "first_seen": "2026-12-18",
+  "epi_week": "2026-W50",
+  "locality": "Jln Papan",
+  "cases": 2,
+  "x": 16466.8,
+  "y": 33746.4,
+  "subzone_id": "jurong-east-jurong-river"
+ },
+ {
+  "first_seen": "2026-12-18",
+  "epi_week": "2026-W50",
+  "locality": "Amber Gdns (King's Mansion, One Amber)",
+  "cases": 2,
+  "x": 35236.3,
+  "y": 31504.6,
+  "subzone_id": "marine-parade-marine-parade"
+ },
+ {
+  "first_seen": "2026-12-18",
+  "epi_week": "2026-W50",
+  "locality": "Anchorvale Ln (Rivercove Residences)",
+  "cases": 3,
+  "x": 33562.1,
+  "y": 41596.2,
+  "subzone_id": "sengkang-anchorvale"
+ },
+ {
+  "first_seen": "2026-12-18",
+  "epi_week": "2026-W50",
+  "locality": "Segar Rd (Blk 458, 461)",
+  "cases": 2,
+  "x": 21110.8,
+  "y": 41098.5,
+  "subzone_id": "bukit-panjang-fajar"
  }
 ]

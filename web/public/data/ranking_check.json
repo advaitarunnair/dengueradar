@@ -1,7 +1,7 @@
 {
- "new_clusters": 31,
- "in_high_prior_week": 8,
- "in_high_or_elevated_prior_week": 13,
+ "new_clusters": 39,
+ "in_high_prior_week": 9,
+ "in_high_or_elevated_prior_week": 16,
  "weeks": [
   "2026-W40"
  ],
@@ -254,6 +254,70 @@
    "subzone_id": "pasir-ris-pasir-ris-central",
    "snapshot_week": "2026-W49",
    "band_week_before": "Low"
+  },
+  {
+   "first_seen": "2026-12-18",
+   "locality": "Hougang Ave 5 (Blk 361, 363)",
+   "cases": 2,
+   "subzone_id": "hougang-kangkar",
+   "snapshot_week": "2026-W49",
+   "band_week_before": "Elevated"
+  },
+  {
+   "first_seen": "2026-12-18",
+   "locality": "Woodlands Circle (Blk 735, 738)",
+   "cases": 2,
+   "subzone_id": "woodlands-woodlands-east",
+   "snapshot_week": "2026-W49",
+   "band_week_before": "Low"
+  },
+  {
+   "first_seen": "2026-12-18",
+   "locality": "Bishan St 23 (Blk 205, 208, 209)",
+   "cases": 3,
+   "subzone_id": "bishan-marymount",
+   "snapshot_week": "2026-W49",
+   "band_week_before": "High"
+  },
+  {
+   "first_seen": "2026-12-18",
+   "locality": "Geylang Bahru (Blk 57, 68)",
+   "cases": 2,
+   "subzone_id": "kallang-geylang-bahru",
+   "snapshot_week": "2026-W49",
+   "band_week_before": "Low"
+  },
+  {
+   "first_seen": "2026-12-18",
+   "locality": "Jln Papan",
+   "cases": 2,
+   "subzone_id": "jurong-east-jurong-river",
+   "snapshot_week": "2026-W49",
+   "band_week_before": null
+  },
+  {
+   "first_seen": "2026-12-18",
+   "locality": "Amber Gdns (King's Mansion, One Amber)",
+   "cases": 2,
+   "subzone_id": "marine-parade-marine-parade",
+   "snapshot_week": "2026-W49",
+   "band_week_before": "Low"
+  },
+  {
+   "first_seen": "2026-12-18",
+   "locality": "Anchorvale Ln (Rivercove Residences)",
+   "cases": 3,
+   "subzone_id": "sengkang-anchorvale",
+   "snapshot_week": "2026-W49",
+   "band_week_before": "Low"
+  },
+  {
+   "first_seen": "2026-12-18",
+   "locality": "Segar Rd (Blk 458, 461)",
+   "cases": 2,
+   "subzone_id": "bukit-panjang-fajar",
+   "snapshot_week": "2026-W49",
+   "band_week_before": "Elevated"
   }
  ],
  "note": "New = cluster centre more than 500 m from every earlier cluster. Band = the subzone's band in the last weekly snapshot before the cluster appeared."
