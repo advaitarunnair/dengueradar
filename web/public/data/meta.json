@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T09:04:09+08:00",
+ "generated_at": "2026-12-19T08:57:16+08:00",
  "epi_week": "2026-W50",
  "current_cases": 78,
  "case_week": "2026-W47",
@@ -31,15 +31,15 @@
   }
  ],
  "outlook_threshold_pct": 15.0,
- "active_clusters": 19,
- "cluster_cases": 118,
+ "active_clusters": 21,
+ "cluster_cases": 128,
  "clusters": {
   "source": "data_gov_sg",
   "source_name": "Dengue Clusters (GEOJSON)",
   "source_url": "https://data.gov.sg/datasets/d_dbfabf16158d1b0e1c420627c0819168/view",
-  "updated_at": "2026-12-16T15:14:45+08:00",
+  "updated_at": "2026-12-17T14:46:30+08:00",
   "fallback_used": true,
-  "note": "NEA's cluster map feed could not be read (JSONDecodeError), so clusters come from the data.gov.sg file, which can lag NEA's page by about a week. Some listed clusters may have closed and newer ones may be missing. Check NEA's cluster page before acting."
+  "note": "NEA's cluster map feed could not be read (HTTPError), so clusters come from the data.gov.sg file, which can lag NEA's page by about a week. Some listed clusters may have closed and newer ones may be missing. Check NEA's cluster page before acting."
  },
  "population_reference_year": 2025,
  "case_data": {
@@ -50,7 +50,7 @@
   "manual_topup_used": false
  },
  "weather": {
-  "window_end": "2026-12-17",
+  "window_end": "2026-12-18",
   "rain_stations_with_data": 84,
   "rain_max_missing_share": 0.1,
   "rain_window_days": 43,
@@ -58,37 +58,37 @@
    {
     "id": "S107",
     "name": "East Coast Park",
-    "missing_days": 38
+    "missing_days": 39
    },
    {
     "id": "S210",
     "name": "Woodlands Centre Road",
-    "missing_days": 24
+    "missing_days": 25
    },
    {
     "id": "S224",
     "name": "Airport Boulevard",
-    "missing_days": 24
+    "missing_days": 23
    },
    {
     "id": "S226",
     "name": "Malan Road",
-    "missing_days": 9
+    "missing_days": 10
    },
    {
     "id": "S231",
     "name": "S231",
-    "missing_days": 42
+    "missing_days": 41
    },
    {
     "id": "S232",
     "name": "S232",
-    "missing_days": 42
+    "missing_days": 41
    },
    {
     "id": "S234",
     "name": "S234",
-    "missing_days": 42
+    "missing_days": 41
    },
    {
     "id": "S307",
@@ -98,7 +98,7 @@
    {
     "id": "S910",
     "name": "S910",
-    "missing_days": 36
+    "missing_days": 35
    },
    {
     "id": "S94",
@@ -106,7 +106,7 @@
     "missing_days": 6
    }
   ],
-  "rain_stations_no_data": 0,
+  "rain_stations_no_data": 1,
   "temp_stations_with_data": 16,
   "changi_source": "MSS daily records to 30 Nov 2026, then real-time station S24",
   "forecast_weather_features_missing": 0

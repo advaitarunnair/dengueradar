@@ -448,5 +448,14 @@
   "x": 21110.8,
   "y": 41098.5,
   "subzone_id": "bukit-panjang-fajar"
+ },
+ {
+  "first_seen": "2026-12-19",
+  "epi_week": "2026-W50",
+  "locality": "Pasir Ris St 11 (Blk 144, 180)",
+  "cases": 2,
+  "x": 42175.0,
+  "y": 38366.9,
+  "subzone_id": "pasir-ris-pasir-ris-drive"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "new_clusters": 39,
+ "new_clusters": 40,
  "in_high_prior_week": 9,
  "in_high_or_elevated_prior_week": 16,
  "weeks": [
@@ -318,6 +318,14 @@
    "subzone_id": "bukit-panjang-fajar",
    "snapshot_week": "2026-W49",
    "band_week_before": "Elevated"
+  },
+  {
+   "first_seen": "2026-12-19",
+   "locality": "Pasir Ris St 11 (Blk 144, 180)",
+   "cases": 2,
+   "subzone_id": "pasir-ris-pasir-ris-drive",
+   "snapshot_week": "2026-W49",
+   "band_week_before": "Low"
   }
  ],
  "note": "New = cluster centre more than 500 m from every earlier cluster. Band = the subzone's band in the last weekly snapshot before the cluster appeared."
